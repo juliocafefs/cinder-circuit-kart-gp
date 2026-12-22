@@ -1,0 +1,6 @@
+[
+  { "file": "screenshots/1-title.jpg", "scene": "title" },
+  { "file": "screenshots/2-race.jpg", "scene": "race" },
+  { "file": "screenshots/3-drift.jpg", "scene": "drift" },
+  { "file": "screenshots/4-finish.jpg", "scene": "finish" }
+]
